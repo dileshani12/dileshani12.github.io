@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Dileshani Manamendra, an Information Technology undergraduate at SLIIT.">
+  <title>Dileshani Manamendra | IT Undergraduate</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(11, 17, 32, 0.95);
+      border-bottom: 1px solid #263449;
+      padding: 18px 0;
+    }
+
+    .nav-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      color: #38bdf8;
+      font-size: 21px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      min-height: 540px;
+      display: flex;
+      align-items: center;
+      padding: 90px 0;
+      background: radial-gradient(ellipse at top right, #17304c, #0b1120 65%);
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.2;
+      margin: 15px 0;
+      color: #f8fafc;
+    }
+
+    .hero h1 span {
+      color: #38bdf8;
+    }
+
+    .intro {
+      color: #38bdf8;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #aab8ca;
+      margin-bottom: 25px;
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 7px;
+      margin: 5px 8px 5px 0;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    .primary {
+      background: #38bdf8;
+      color: #08111e;
+    }
+
+    .primary:hover {
+      background: #7dd3fc;
+    }
+
+    .outline {
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+    }
+
+    .outline:hover {
+      background: #16344a;
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      font-size: 30px;
+      margin-bottom: 30px;
+      color: #38bdf8;
+    }
+
+    .about-text {
+      max-width: 850px;
+      color: #b8c4d5;
+      font-size: 17px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .skill-box, .project-card {
+      background: #131e30;
+      border: 1px solid #263449;
+      border-radius: 12px;
+      padding: 23px;
+    }
+
+    .skill-box h3 {
+      color: #f8fafc;
+      margin-bottom: 12px;
+    }
+
+    .skill-box p {
+      color: #aab8ca;
+      font-size: 14px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project-card h3 {
+      color: #f8fafc;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .project-card p {
+      color: #aab8ca;
+      font-size: 15px;
+      margin-bottom: 15px;
+    }
+
+    .tech {
+      color: #38bdf8;
+      font-size: 13px;
+      margin: 12px 0 18px;
+    }
+
+    .project-card .btn {
+      align-self: flex-start;
+    }
+
+    .contact-box {
+      background: #131e30;
+      border: 1px solid #263449;
+      border-radius: 12px;
+      padding: 30px;
+    }
+
+    .contact-box p {
+      color: #b8c4d5;
+      margin: 8px 0;
+    }
+
+    .contact-box a {
+      color: #38bdf8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #263449;
+      color: #8292a8;
+      font-size: 14px;
+    }
+
+    @media (max-width: 650px) {
+      .nav-content {
+        flex-direction: column;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 13px;
+      }
+
+      .hero {
+        min-height: 450px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="container nav-content">
+      <a href="#home" class="logo">Dileshani.</a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container">
+      <div class="intro">HELLO, I'M</div>
+      <h1>Dileshani <span>Manamendra</span></h1>
+      <p>
+        Fourth-Year Information Technology Undergraduate at SLIIT.
+        Interested in Software Development, Quality Assurance and UI/UX Design.
+      </p>
+      <a class="btn primary" href="#projects">View My Projects</a>
+      <a class="btn outline" href="https://github.com/dileshani12" target="_blank">GitHub Profile</a>
+      <a class="btn outline" href="https://linkedin.com/in/dileshani-manamendra" target="_blank">LinkedIn</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+          I am a fourth-year Information Technology undergraduate at
+          Sri Lanka Institute of Information Technology (SLIIT).
+          I have an academic background in software development, web
+          technologies, databases and mobile application development.
+          I am also interested in software testing and UI/UX design.
+          I enjoy learning new technologies and improving my technical skills
+          through academic projects and practical experience.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Programming</h3>
+            <p>Java, Python, JavaScript</p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Web Development</h3>
+            <p>React.js, Node.js, Express.js, HTML, CSS</p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Databases</h3>
+            <p>MySQL, MongoDB</p>
+          </div>
+
+          <div class="skill-box">
+            <h3>UI/UX Design</h3>
+            <p>Figma, UI Design, Prototyping</p>
+          </div>
+
+          <div class="skill-box">
+            <h3>QA & Testing</h3>
+            <p>Manual Testing, Test Cases, Bug Reporting, Postman, Playwright</p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Tools</h3>
+            <p>Git, GitHub, Jupyter Notebook, Visual Studio</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Academic Projects</h2>
+
+        <div class="projects-grid">
+
+          <div class="project-card">
+            <div>
+              <h3>CampusConnect</h3>
+              <p>
+                A collaborative university platform with several student
+                services. My contribution focused on the Campus Marketplace,
+                including product management, product search and Buy/Sell
+                functionality.
+              </p>
+              <div class="tech">React.js • Node.js • Express.js • MongoDB</div>
+            </div>
+            <a class="btn outline" href="https://github.com/dileshani12/CampusConnect" target="_blank">View on GitHub</a>
+          </div>
+
+          <div class="project-card">
+            <div>
+              <h3>Imili Pocket</h3>
+              <p>
+                An Android mobile application project focused on personal
+                finance management, including income and expense tracking
+                and budget management.
+              </p>
+              <div class="tech">Kotlin • Android Development</div>
+            </div>
+            <a class="btn outline" href="https://github.com/dileshani12/Imili-Pocket" target="_blank">View on GitHub</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-box">
+          <p>Email: <a href="mailto:dileshanimanamendra336@gmail.com">dileshanimanamendra336@gmail.com</a></p>
+          <p>LinkedIn: <a href="https://linkedin.com/in/dileshani-manamendra" target="_blank">My LinkedIn Profile</a></p>
+          <p>GitHub: <a href="https://github.com/dileshani12" target="_blank">github.com/dileshani12</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Dileshani Manamendra | Personal Portfolio</p>
+  </footer>
+
+</body>
+</html>
