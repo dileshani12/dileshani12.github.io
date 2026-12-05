@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Dileshani Manamendra – Portfolio of an Information Technology undergraduate at SLIIT.">
+  <meta name="description" content="Dileshani Manamendra – Fourth-Year IT Undergraduate at SLIIT focused on Full-Stack Development, QA & Testing, and UI/UX Design.">
   <title>Dileshani Manamendra</title>
 
   <style>
@@ -69,14 +69,37 @@
       min-height: 540px;
       display: flex;
       align-items: center;
-      padding: 90px 0;
+      padding: 85px 0;
       background: radial-gradient(ellipse at top right, #17304c, #0b1120 65%);
     }
 
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 0.75fr;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .profile-wrap {
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-img {
+      width: 235px;
+      height: 235px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 50%;
+      border: 3px solid #38bdf8;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      background: #131e30;
+    }
+
     .hero h1 {
-      font-size: clamp(36px, 6vw, 58px);
+      font-size: clamp(36px, 5.5vw, 56px);
       line-height: 1.2;
-      margin: 15px 0;
+      margin: 14px 0;
       color: #f8fafc;
     }
 
@@ -88,12 +111,20 @@
       color: #38bdf8;
       font-weight: 600;
       letter-spacing: 2px;
+      font-size: 13px;
+    }
+
+    .role-focus {
+      color: #7dd3fc;
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 12px;
     }
 
     .hero p {
-      max-width: 650px;
+      max-width: 640px;
       color: #aab8ca;
-      margin-bottom: 25px;
+      margin-bottom: 24px;
       font-size: 17px;
     }
 
@@ -130,19 +161,19 @@
 
     .section-title {
       font-size: 30px;
-      margin-bottom: 30px;
+      margin-bottom: 28px;
       color: #38bdf8;
     }
 
     .about-text {
-      max-width: 850px;
+      max-width: 860px;
       color: #b8c4d5;
       font-size: 17px;
     }
 
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
       gap: 18px;
     }
 
@@ -155,7 +186,7 @@
 
     .skill-box h3 {
       color: #f8fafc;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .skill-box p {
@@ -200,20 +231,20 @@
 
     .project-card h3 {
       color: #f8fafc;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       font-size: 20px;
     }
 
     .project-card p {
       color: #aab8ca;
       font-size: 15px;
-      margin-bottom: 15px;
+      margin-bottom: 14px;
     }
 
     .tech {
       color: #38bdf8;
       font-size: 13px;
-      margin: 12px 0 18px;
+      margin: 10px 0 18px;
     }
 
     .project-card .btn {
@@ -321,6 +352,23 @@
       font-size: 14px;
     }
 
+    @media (max-width: 820px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .profile-img {
+        width: 190px;
+        height: 190px;
+      }
+    }
+
     @media (max-width: 650px) {
       .nav-content {
         flex-direction: column;
@@ -333,6 +381,7 @@
 
       .hero {
         min-height: 450px;
+        padding: 60px 0;
       }
 
       .lightbox-stage img {
@@ -363,16 +412,23 @@
   </nav>
 
   <header class="hero" id="home">
-    <div class="container">
-      <div class="intro">HELLO, I'M</div>
-      <h1>Dileshani <span>Manamendra</span></h1>
-      <p>
-        Fourth-Year Information Technology Undergraduate at SLIIT.
-        Interested in Software Development, Quality Assurance and UI/UX Design.
-      </p>
-      <a class="btn primary" href="#projects">View My Projects</a>
-      <a class="btn outline" href="https://github.com/dileshani12" target="_blank">GitHub Profile</a>
-      <a class="btn outline" href="https://linkedin.com/in/dileshani-manamendra" target="_blank">LinkedIn</a>
+    <div class="container hero-grid">
+      <div>
+        <div class="intro">HELLO, I'M</div>
+        <h1>Dileshani <span>Manamendra</span></h1>
+        <div class="role-focus">Full-Stack & Backend Development • QA & Testing • UI/UX Design</div>
+        <p>
+          Fourth-Year Information Technology Undergraduate at SLIIT.
+          Building clean web and mobile applications, REST APIs, automated
+          and manual test suites, and intuitive user interfaces.
+        </p>
+        <a class="btn primary" href="#projects">View My Projects</a>
+        <a class="btn outline" href="https://github.com/dileshani12" target="_blank">GitHub Profile</a>
+        <a class="btn outline" href="https://linkedin.com/in/dileshani-manamendra" target="_blank">LinkedIn</a>
+      </div>
+      <div class="profile-wrap">
+        <img src="images/profile.png" alt="Dileshani Manamendra" class="profile-img">
+      </div>
     </div>
   </header>
 
@@ -382,13 +438,13 @@
       <div class="container">
         <h2 class="section-title">About Me</h2>
         <p class="about-text">
-          I am a fourth-year Information Technology undergraduate at
-          Sri Lanka Institute of Information Technology (SLIIT).
-          I have an academic background in software development, web
-          technologies, databases and mobile application development.
-          I am also interested in software testing and UI/UX design.
-          I enjoy learning new technologies and improving my technical skills
-          through academic projects and practical experience.
+          I am a fourth-year Information Technology undergraduate at the
+          Sri Lanka Institute of Information Technology (SLIIT) targeting
+          internship and junior roles in Software / Full-Stack Development,
+          Quality Assurance, and UI/UX Design. My practical work spans
+          React, Node.js, Express, Spring Boot, and Kotlin applications,
+          REST APIs, relational and NoSQL databases, Postman and Playwright
+          testing, and Figma wireframing and prototyping.
         </p>
       </div>
     </section>
@@ -404,18 +460,18 @@
           </div>
 
           <div class="skill-box">
-            <h3>Web Development</h3>
-            <p>React.js, Node.js, Express.js, Spring Boot, HTML, CSS</p>
+            <h3>Web & Backend</h3>
+            <p>React.js, Node.js, Express.js, Spring Boot, REST APIs, HTML, CSS</p>
           </div>
 
           <div class="skill-box">
             <h3>Databases</h3>
-            <p>MySQL, MongoDB</p>
+            <p>MySQL, MongoDB, MongoDB Atlas</p>
           </div>
 
           <div class="skill-box">
             <h3>UI/UX Design</h3>
-            <p>Figma, UI Design, Prototyping</p>
+            <p>Figma, Wireframing, Interactive Prototyping, UI Layouts</p>
           </div>
 
           <div class="skill-box">
@@ -424,8 +480,8 @@
           </div>
 
           <div class="skill-box">
-            <h3>Tools</h3>
-            <p>Git, GitHub, Jupyter Notebook, Visual Studio Code</p>
+            <h3>Tools & Workflow</h3>
+            <p>Git, GitHub, Visual Studio Code, Jupyter Notebook</p>
           </div>
         </div>
       </div>
@@ -452,9 +508,9 @@
               <span class="img-hint">Click image to view all 3 screenshots →</span>
               <h3>CampusConnect</h3>
               <p>
-                A collaborative university platform with several student
-                services. My contribution focused on the Campus Marketplace,
-                including product management, product search and Buy/Sell
+                Collaborative university platform with student services.
+                Developed the Campus Marketplace module featuring product
+                listings, keyword search, seller workflows, and Buy/Sell
                 functionality.
               </p>
               <div class="tech">React.js • Node.js • Express.js • MongoDB</div>
@@ -466,9 +522,8 @@
             <div>
               <h3>Imili Pocket</h3>
               <p>
-                An Android mobile application project focused on personal
-                finance management, including income and expense tracking
-                and budget management.
+                Android personal finance application built with Kotlin for
+                income and expense tracking and personal budget management.
               </p>
               <div class="tech">Kotlin • Android Development</div>
             </div>
@@ -491,9 +546,9 @@
               <span class="img-hint">Click image to view all 4 screenshots →</span>
               <h3>Smart Campus – Facilities & Asset Catalogue</h3>
               <p>
-                Full-stack campus management module (IT3030 PAF) supporting
+                Full-stack campus resource module (IT3030 PAF) supporting
                 CRUD operations, weekly availability windows, resource status
-                management, and search/filtering.
+                tracking, and search/filtering.
               </p>
               <div class="tech">Java • Spring Boot • React • REST API • Postman</div>
             </div>
